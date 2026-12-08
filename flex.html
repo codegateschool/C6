@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+
+    <style>
+        .big-box{
+            display: flex;
+            justify-content:space-evenly;
+            flex-direction: row;
+            background-color: lightblue;
+            border: 2px solid black;
+        }
+        .box1, .box2{
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 50%;
+        }
+        .box1{
+            background-color: lightgreen;
+        }
+        .box2{
+            background-color: lightcoral;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- 
+        div = division = تقسم 
+        flex = flexible = مرن
+    -->
+    <div class="big-box">
+
+        <div class="box1">
+            <h1>box 1</h1>
+            <p>this is box1 </p>
+        </div>
+
+        <div class="box2">
+            <h1>box 2</h1>
+            <p>this is box2 </p>
+        </div>
+
+    </div>    
+
+</body>
+</html>
